@@ -3,8 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>BOOKORA|Book. Manage. Relax.</title>
+    <!-- FONT AWESOME -->
+     <link rel="stylesheet" 
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- JAVASCRIPT -->
     <script src="js/script.js" defer></script>
 </head>
 <body>
@@ -42,8 +50,173 @@
 
         </div>
      </header>
-       
-         <!-- HERO SECTION -->
+
+     <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="container hero-container">
+         <div class="hero-content">
+          <span class="hero-label">
+            YOUR TIME, YOUR CHOICE
+          </span>
+          <h1>
+            BOOK<span>ORA</span>
+          </h1>
+
+          <h2>
+            Book. Manage. Relax.
+          </h2>
+        <p class="hero-description">
+            Your all-in-one appoinment booking platform for services you love anytime, anywhere.
+        </p>
+
+        <!-- SEARCH BAR -->
+         <form class="search-bar" id="searchForm">
+            <span class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+            <input type="text" id="servicesearch" placeholder="search for a service..." arial-label="search for a service">
+
+            <button type="submit">
+                Search
+            </button>
+         </form>
+
+         <!-- HERO FEATURES -->
+          <div class="hero-features">
+            <div class="feature">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Quick Booking</span>
+            </div>
+            <div class="feature">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Secure & Reliable</span>
+            </div>
+            <div class="feature">
+                <i class="fa-solid fa-face-smile"></i>
+                <span>User Friendly</span>
+            </div>
+              </div>
+           </div>
+        </div>
+
+        <!-- HERO VISUAL -->
+         <div class="hero-visual">
+          <div class="visual-glow"></div>
+        <div class="booking-card">
+        <div class="booking-card-top"><span>BOOKORA</span> <span class="status">Available</span></div>
+        <div class="booking-illustration">
+        <div class="calender-icon">
+            <i class="fa-solid fa-calender-days"></i>
+        </div>
+        <div class="clock-icon">
+            <i class="fa-soild fa-clock"></i>
+        </div>
+        <h3>
+            Your next appointment
+        </h3>
+         <p>
+            Simple booking. Better experiences.
+         </p>
+         <div class="booking-card-bottom">
+            <span>Discover Services.</span>
+            <i class="fa-solid fa-globe"></i>
+         </div>
+        </div>
+         
+        <div class="floating-note">
+            <span>/</span>
+            Easy & Convenient
+        </div>
+
+        <div class="hero-slogan"> 
+            Book Smarter,<br>Live better!
+             </div>
+            </div>
+         </div>
+     </section>
+
+     <!-- SERVICE SECTION -->
+      <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">DISCOVER</span>
+                    <h2>
+                        Our Services
+                    </h2>
+                    <p>Find and book the services you need.</p>
+                </div>
+
+                <a href="services" class="view-all">
+                    View All Services>>>.
+                </a>
+            </div>
+             
+            <!-- SERVICE CATEGORIES -->
+             <div class="service-grid" id="serviceGrid">
+                <a href="#service" class="service-card" data-serice="beauty salon">
+                <div class="service-icon">
+                    <i class="fa-solid fa-scissors"></i>
+                </div>
+                <h3>Beauty & Salon</h3>
+                <p>Look good, feel great.</p>
+                </a>
+
+                <a href="#services" class="service-card" data-service="healthcare">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3>Healthcare</h3>
+                    <p>Your health matters.</p>
+                </a>
+
+                <a href="#services" class="service-card" data-service="tech services">
+                    <div class="service-icon">
+                        <i class="fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Learn and grow.</p>
+                </a>
+
+                <a href="#services" class="service-card" data-service="food dining">
+                    <div class="service-icon">
+                        <i class="fa-utensils"></i>
+                    </div>
+                    <h3>Food & Dining</h3>
+                    <p>Enjoy great experiences.</p>
+                </a>
+
+                 <a href="#services" class="service-card" data-service="more">
+                    <div class="service-icon">
+                        <i class="fa-ellipsis"></i>
+                    </div>
+                    <h3>More services</h3>
+                    <p>Explore more options.</p>
+                </a>
+             </div>
+
+             <p id="searchMessage" class="search-message" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- ABOUT PLACEHOLDER -->
+       <section class="about section" id="about">
+        <div class="container">
+            <h2>Everything you need, in one place.</h2>
+            <p>
+                BOOKORA makes discovering and booking services easier, faster and more convenient.
+            </p>
+        </div>
+       </section>
+
+       <!-- CONTACT PLACEHOLDER -->
+        <footer id="contact">
+            <div class="container">
+                <h2>BOOK<span>ORA</span></h2>
+             <p>Book. Manage. Relax.</p>
+             <p> 2026 BOOKORA. All rights reserved.</p>
+            </div>
+        </footer>
           
 
 </body>
