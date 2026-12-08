@@ -666,3 +666,100 @@ body{
       font-size: 29px;
     }
   }
+
+  /* HOW BOOKORA WORKS */
+  .how-it-works{
+    padding: 75px 0;
+    background: #F7F4FC;
+  }
+
+  .works-heading {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .works-heading h2{
+    color: var(--primary);
+    font-size: 32px;
+    margin: 8px 0;
+  }
+
+  .works-heading p{
+    color: var(--text);
+    font-size: 15px;
+  }
+
+  .steps-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .step-card {
+    background: var(--white);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #EDE6F8;
+    transition: 0.3s;
+  }
+
+  .step-card:hover {
+     transform: translateY(-7px);
+     box-shadow: 0 12px 30px #35107815;
+  }
+
+  .step-icon{
+    width: 75px;
+    height: 75px;
+    background: #EDE5FC;
+    color: var(--secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+  }
+
+  .step-number {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .step-number {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .step-card h3{
+    color: var(--primary);
+    font-size: 19px;
+    margin: 10px 0;
+  }
+
+  .step-card p{
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* MOBILE RESPONSIVENESS */
+  @media (max-width: 768px) {
+    .how-it-works {
+      padding: 50px 0;
+    }
+
+    .works-heading h2{
+      font-size: 26px;
+    }
+    .steps-container {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .step-card {
+      padding: 30px 20px;
+    }
+  }
