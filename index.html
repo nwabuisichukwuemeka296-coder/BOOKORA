@@ -33,7 +33,7 @@
 
             <nav class="nav-links" id="navLinks">
                 <a href="#home" class="active">Home</a>
-                <a href="#Services">Services</a>
+                <a href="#services">Services</a>
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
 
@@ -74,7 +74,7 @@
             <span class="search-icon">
                 <i class="fa-solid fa-magnifying-glass"></i>
             </span>
-            <input type="text" id="servicesearch" placeholder="search for a service..." arial-label="search for a service">
+            <input type="text" id="serviceSearch" placeholder="search for a service..." aria-label="search for a service">
 
             <button type="submit">
                 Search
@@ -106,10 +106,10 @@
         <div class="booking-card-top"><span>BOOKORA</span> <span class="status">Available</span></div>
         <div class="booking-illustration">
         <div class="calender-icon">
-            <i class="fa-solid fa-calender-days"></i>
+            <i class="fa-solid fa-calendar-days"></i>
         </div>
         <div class="clock-icon">
-            <i class="fa-soild fa-clock"></i>
+            <i class="fa-solid fa-clock"></i>
         </div>
         <h3>
             Your next appointment
@@ -154,7 +154,7 @@
              
             <!-- SERVICE CATEGORIES -->
              <div class="service-grid" id="serviceGrid">
-                <a href="#service" class="service-card" data-serice="beauty salon">
+                <a href="#service" class="service-card" data-service="beauty salon">
                 <div class="service-icon">
                     <i class="fa-solid fa-scissors"></i>
                 </div>
@@ -170,9 +170,9 @@
                     <p>Your health matters.</p>
                 </a>
 
-                <a href="#services" class="service-card" data-service="tech services">
+                <a href="#services" class="service-card" data-service="education">
                     <div class="service-icon">
-                        <i class="fa-graduation-cap"></i>
+                        <i class="fa-solid fa-graduation-cap"></i>
                     </div>
                     <h3>Education</h3>
                     <p>Learn and grow.</p>
@@ -180,7 +180,7 @@
 
                 <a href="#services" class="service-card" data-service="food dining">
                     <div class="service-icon">
-                        <i class="fa-utensils"></i>
+                        <i class="fa-solid fa-utensils"></i>
                     </div>
                     <h3>Food & Dining</h3>
                     <p>Enjoy great experiences.</p>
@@ -188,7 +188,7 @@
 
                  <a href="#services" class="service-card" data-service="more">
                     <div class="service-icon">
-                        <i class="fa-ellipsis"></i>
+                        <i class=" fa-solid fa-ellipsis"></i>
                     </div>
                     <h3>More services</h3>
                     <p>Explore more options.</p>
@@ -245,7 +245,7 @@
                             <span>Starting from</span>
                             <strong>5,000</strong>
                         </div>
-                        <a href="provider-profile" class="profile-btn">View profile</a>
+                        <button class="profile-btn" data-provider="david">View profile</button>
                     </div>
                  </div>
             </div>
@@ -275,7 +275,7 @@
                             <span>Starting from</span>
                             <strong>8,000</strong>
                         </div>
-                        <a href="provider-profile" class="profile-btn">View profile</a>
+                        <button class="profile-btn" data-provider="amara">View Profile</button>
                     </div>
                  </div>
             </div>
@@ -306,13 +306,88 @@
                             <span>Starting from</span>
                             <strong>4,000</strong>
                         </div>
-                        <a href="provider-profile" class="profile-btn">View profile</a>
+                        <button class="profile-btn" data-provider="michael">View Profile</button>
                     </div>
                  </div>
             </div>
         </div>
      </div>
      </section>
+
+     <!-- PROFILE VIEW MODAL -->
+      <div class="profile-overlay" id="profileOverlay">
+        <div class="profile-modal">
+
+            <!-- CLOSE BUTTON -->
+             <button class="close-profile" id="closeProfile">
+                <i class="fa-solid fa-xmark"></i>
+             </button>
+             <!-- PROFILE HEADER -->
+              <div class="profile-header">
+                <img  id="profileImage"  src="" alt="Provider">
+                <div class="Profile-header-info">
+                    <span class="section-label" id="profileCategory">CATEGORY</span>
+                    <h2 id="profileName">Provider Name</h2>
+                    <p id="profileProfession">Professional Title</p>
+                    <p id="profileLocation"></p>
+                    <div class="profile-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <strong id="profileRating">4.9</strong>
+                        <span id="profileReviews">(120 reviews)</span>
+                    </div>
+                    <p class="profile-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </p>
+                </div>
+              </div>
+
+              <!-- PROFILE BODY -->
+               <div class="profile-body">
+                <div class="profile-about">
+                    <h3>About the Professional</h3>
+                    <p id="profileBio"></p>
+                    <div class="experience-box">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <div><strong id="profileExperience"></strong>
+                        <span>Professional Experience</span>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- SERVICES OFFERED -->
+                 <div class="profile-services">
+                    <h3>Services Offered</h3>
+                    <div id="profileServiceList">  
+                        <!-- services will be added by javascript -->
+                    </div>
+                 </div>
+                 <!-- WORKING HOURS -->
+                  <div class="profile-hours">
+                    <h3>Working Hours</h3>
+                    <p>
+                        <i class="fa-regular fa-clock"></i>
+                        <span id="profileHours">
+
+                        </span>
+                    </p>
+                  </div>
+
+                  <!-- BOOKING ACTION -->
+                   <div class="profile-booking">
+                    <div>
+                        <span>Starting from</span>
+                        <strong id="profileStartingPrice"></strong>
+                    </div>
+
+                    <button id="continueBooking">
+                    Continue to Booking
+                    <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                   </div>
+                   <p id="profileBookingMessage" aria-live="polite"></p>
+               </div>
+        </div>
+      </div>
 
 
 
@@ -354,7 +429,7 @@
                      <!-- step 3 -->
                       <div class="step-card">
                         <div class="step-icon">
-                            <i class="fa-solid fa calender-check"></i>
+                            <i class="fa-solid fa-calendar-check"></i>
                         </div>
                         <span class="step-number">03</span>
                         <h3>Confirm Booking</h3>

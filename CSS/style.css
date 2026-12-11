@@ -896,4 +896,348 @@ body{
   }
 
   /* PRICE AND BUTTON */
-  
+.provider-buttom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  border-top: 1px solid #EEEAF4;
+  padding-top: 18px;
+}
+
+.provider-price{
+  display: flex;
+  flex-direction: column;
+}
+
+.provider-price span{
+  color: var(--text);
+  font-size: 11px;
+}
+
+.provider-price strong {
+  color: var(--primary);
+  font-size: 17px;
+}
+
+.profile-btn{
+  background: var(--primary);
+  color: var(--White);
+  padding: 11px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.profile-btn:hover{
+  background: var(--secondary);
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+  .providers-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  .featured-providers {
+    padding: 50px 0;
+  }
+  .providers-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .providers-heading h2{
+    font-size: 25px;
+  }
+  .providers-heading p{
+    font-size: 12px;
+  }
+  .providers-heading .view-all{
+    font-size: 11px;
+    margin-top: 25px;
+  }
+  .providers-grid{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .provider-image {
+    height: 240px;
+  }
+}
+
+
+/* PPROVIDER PROFILE MODAL */
+.profile-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 8, 30, 0.75);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+profile-overlay.show {
+  display: flex;
+}
+
+.profile-model {
+  background: var(--White);
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 18px;
+  position: relative;
+  animation: profileAppear 0.3s ease;
+}
+
+@keyframes profileAppear{
+  from{
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CLOSE BUTTON */
+.close-profile{
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 5;
+
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+
+  background: var(--light);
+  color: var(--primary);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* PROFILE HEADER */
+.profile-header{
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  padding: 35px 30px;
+  background: var(--light);
+
+}
+
+.profile-header img{
+  width: 125px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.profile-header-info h2 {
+   color: var(--primary);
+   font-size: 25px;
+   margin: 5px 0;
+}
+
+.profile-header-info > p{
+  color: var(--text);
+  font-size: 14px;
+}
+.profile-rating{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.profile-rating i{
+  color: var(--accent);
+}
+
+.profile-rating span{
+  color: var(--text);
+}
+
+.profile-location{
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* PROFILE BODY */
+.profile-body {
+  padding: 30px;
+}
+
+.profile-body h3{
+  color: var(--primary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* EXPERIENCE */
+.experience-box{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--light);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  color: var(--primary);
+}
+
+.experience-box > i{
+  font-size: 25px;
+}
+.experience-box div{
+  display: flex;
+  flex-direction: column;
+
+}
+
+.experience-box strong{
+  font-size: 15px;
+}
+
+.experience-box span{
+  color: var(--text);
+  font-size: 12px;
+}
+
+/* SERVICE */
+.profile-services {
+  margin-top: 25px;
+}
+.profile-service-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 15px 0;
+  border-bottom: 1px solid #EEEAF4;
+}
+.profile-service-item h4{
+  color: var(--dark);
+  font-size: 14px;
+}
+.profile-service-item p{
+  color: var(textt);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.profile-service-item strong {
+  color: var(--primary);
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* WORKING HOURS */
+.Profile-hours {
+  margin-top: 25px;
+}
+.profile-hours p{
+  color: var(--text);
+  font-size: 14px;
+}
+.profile-hours i{
+  color: var(--secondary);
+  margin-right: 8px;
+}
+
+/* BOOKING ACTION */
+.profile-booking {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  border-top: 1px solid #EEEAF4;
+  padding-top: 22px;
+  margin-top: 25px;
+}
+.profile-booking div{
+  display: flex;
+  flex-direction: column;
+}
+.profile-booking div span {
+  color: var(--text);
+  font-size: 12px;
+}
+.profile-booking div strong {
+  color: var(--primary);
+  font-size: 12px;
+}
+.profile-booking button {
+  border: none;
+  border-radius: 8px;
+  padding: 14px 20px;
+  background: var(--primary);
+  color: var(--White);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.profile-booking button:hover {
+  background: var(--secondary);
+}
+
+#profileBookingMessage {
+  margin-top: 12px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+
+/* MOBILE PROFILE */
+@media(max-width: 600px){
+  .profile-overlay {
+    padding: 10px;
+  }
+  .profile-modal{
+    max-height: 95vh;
+  }
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 18px 22px;
+  }
+  .profile-header img{
+    width: 105px;
+    height: 105px;
+  }
+  .profile-rating,
+  .profile-location {
+    justify-content: center;
+  }
+  .profile-body{
+    padding: 22px 18px;
+  }
+  .profile-booking {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .profile-booking button {
+    width: 100%;
+  }
+}
+
+.profile-btn{
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
